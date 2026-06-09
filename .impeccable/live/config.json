@@ -1,0 +1,6 @@
+{
+  "files": ["**/*.php", "**/*.html"],
+  "insertBefore": "</body>",
+  "commentSyntax": "html",
+  "cspChecked": true
+}

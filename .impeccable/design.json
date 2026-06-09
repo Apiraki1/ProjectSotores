@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-06-02T10:00:00Z",
+  "title": "Design System: Office System",
+  "extensions": {
+    "colorMeta": {
+      "primary": { "role": "primary", "displayName": "Core Blue", "canonical": "#2563eb" },
+      "digital-cyan": { "role": "primary", "displayName": "Digital Cyan", "canonical": "#00d9ff" },
+      "neutral-bg": { "role": "neutral", "displayName": "Clean Slate", "canonical": "#f8fafc" },
+      "space-bg": { "role": "neutral", "displayName": "Deep Space", "canonical": "#0a0e27" }
+    },
+    "typographyMeta": {
+      "display": { "displayName": "Display", "purpose": "Main headers and highlights." },
+      "body": { "displayName": "Body", "purpose": "General interface text." }
+    },
+    "shadows": [
+      { "name": "ambient-low", "value": "0 1px 2px 0 rgba(0, 0, 0, 0.05)", "purpose": "Subtle card separation." },
+      { "name": "focus-lift", "value": "0 10px 15px -3px rgba(0, 0, 0, 0.1)", "purpose": "Active focus or modals." }
+    ],
+    "motion": [
+      { "name": "standard-ease", "value": "ease-out", "purpose": "Default state transitions." }
+    ],
+    "breakpoints": [
+      { "name": "mobile", "value": "480px" },
+      { "name": "tablet", "value": "768px" },
+      { "name": "desktop", "value": "1024px" }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "The main action button.",
+      "html": "<button class=\"ds-btn-primary\">CONFIRM ACTION</button>",
+      "css": ".ds-btn-primary { background: var(--primary, #2563eb); color: white; padding: 12px 24px; font-weight: 600; border-radius: 12px; border: none; cursor: pointer; transition: background 0.2s; } .ds-btn-primary:hover { background: var(--primary-dark, #1e40af); }"
+    },
+    {
+      "name": "Info Card",
+      "kind": "card",
+      "refersTo": "card",
+      "description": "Main content container.",
+      "html": "<div class=\"ds-card\"><h3>Item Title</h3><p>Description goes here.</p></div>",
+      "css": ".ds-card { background: var(--panel-white, #ffffff); border: 1px solid var(--border-color, #e2e8f0); border-radius: 24px; padding: 24px; box-shadow: var(--shadow-sm); }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Precision Lab",
+    "overview": "Built for accuracy, efficiency, and clarity. Treats equipment management with laboratory-grade precision.",
+    "keyCharacteristics": ["High Contrast", "Technical Rigor", "Dual Personality"],
+    "rules": [
+      { "name": "The Status Clarity Rule", "body": "Status indicators must never use muted tones.", "section": "colors" },
+      { "name": "The Flat-Surface Rule", "body": "Inputs and secondary containers remain flat (1px border).", "section": "elevation" }
+    ],
+    "dos": ["Do use var(--primary) for all main call-to-actions", "Do maintain at least 24px of padding in main cards"],
+    "donts": ["Don't use low-contrast gray text", "Don't use small click targets"]
+  }
+}
